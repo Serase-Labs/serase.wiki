@@ -1,1 +1,1 @@
-Welcome to the serase wiki!
+Welcome to the serase wikipedia!
