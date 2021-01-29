@@ -40,13 +40,12 @@ Logo, as interfaces envolvidas nesse processo são:
     -   [ ] Integração com view de login do servidor 🔥
 -   [ ] Interface Onboarding
     -   [ ] Interface de Confirmação de Cadastro 🔥 [Figma](https://www.figma.com/file/qoMbCtqSmMv3cpp6OPkx6u/Serase?node-id=1602%3A1709)
-    -   [ ] Interface de apresentação para feature Movimentação Comum 🔥 [Figma]
+    -   [ ] Interface de apresentação para feature Movimentação Comum 🔥 [Figma](https://www.figma.com/file/qoMbCtqSmMv3cpp6OPkx6u/Serase?node-id=1961%3A2156
             A interface permite que o usuário insira a sua quantia atual de dinheiro, para realizar um "balanço de caixa" e essa quantia é efetivada como uma movimentação comum e deixa eleva o seu saldo ao valor que o usuário possui atualmente.
     -   [ ] Interface de apresentação para feature Despesas Fixas
     -   [ ] Interface de apresentação para feature Dívida
 -   [ ] Interface de Inicio pós-login (Visualização Geral) 🔥 [Figma](https://www.figma.com/file/qoMbCtqSmMv3cpp6OPkx6u/Serase?node-id=1962%3A222)
--   [ ] Interface de Menu de Configurações [Figma]
-
+-   [ ] Interface de Menu de Configurações
     -   [ ] Botão de Logoff
 
     ### Necessidades
