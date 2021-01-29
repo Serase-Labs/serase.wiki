@@ -1,3 +1,8 @@
 -   Features
-    -   Features
-    -   Features
+    -   [Login e Cadastro](acesso.md) 🔥
+    -   Movimentações Financeiras 🔥
+    -   Relatórios Comuns
+    -   Despesas Fixas
+    -   Dívidas
+    -   Notificações
+    -   Configurações
