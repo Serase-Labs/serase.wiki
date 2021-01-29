@@ -17,9 +17,9 @@ A apresentação das features acontece de maneira optativamente interativa, send
 
 Para que o usuário passe pelo **processo completo de onboarding** teremos os seguintes passos:
 
-\*"O usuário inicializa a aplicação e se depara com a tela de login onde opta por criar uma conta. O formulário de cadastro é preenchido com as informações pertinentes para um cadastro básico. Ao longo do preenchimento ele é apresentado com parâmetros para a validade da sua senha e email e se os obedecer, terá um cadastro efetuada com sucesso. Após receber do servidor que o cadastro foi realizado, a página de confirmação é mostrada e o usuário opta por começar a utilizar o aplicativo."
+_"O usuário inicializa a aplicação e se depara com a tela de login onde opta por criar uma conta. O formulário de cadastro é preenchido com as informações pertinentes para um cadastro básico. Ao longo do preenchimento ele é apresentado com parâmetros para a validade da sua senha e email e se os obedecer, terá um cadastro efetuada com sucesso. Após receber do servidor que o cadastro foi realizado, a página de confirmação é mostrada e o usuário opta por começar a utilizar o aplicativo."_
 
-"O usuário é então apresentado com uma interface de navegação modelo galeria (ele pode passar para o lado as telas que lhe forem mostradas) e pode optar por interagir ou não com elas. Chegando ao final, ele concluí seu onboarding, conhecendo mais sobre as funcionalidades do aplicativo e tem acesso a tela de visualização geral."\*
+_"O usuário é então apresentado com uma interface de navegação modelo galeria (ele pode passar para o lado as telas que lhe forem mostradas) e pode optar por interagir ou não com elas. Chegando ao final, ele concluí seu onboarding, conhecendo mais sobre as funcionalidades do aplicativo e tem acesso a tela de visualização geral."_
 
 Para que o usuário passe pelo **login** teremos os seguintes passos:
 
