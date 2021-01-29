@@ -37,7 +37,7 @@ Logo, as interfaces envolvidas nesse processo são:
 -   [ ] Interface de Cadastro: Formulário
     -   [x] Implementação da UI 🔥 [Figma](https://www.figma.com/file/qoMbCtqSmMv3cpp6OPkx6u/Serase?node-id=831%3A18)
     -   [x] Validação dos formulários 🔥
-    -   [ ] Integração com view de login do servidor 🔥
+    -   [ ] Integração com view de cadastro do servidor 🔥
 -   [ ] Interface Onboarding
     -   [ ] Interface de Confirmação de Cadastro 🔥 [Figma](https://www.figma.com/file/qoMbCtqSmMv3cpp6OPkx6u/Serase?node-id=1602%3A1709)
     -   [ ] Interface de apresentação para feature Movimentação Comum 🔥 [Figma](https://www.figma.com/file/qoMbCtqSmMv3cpp6OPkx6u/Serase?node-id=1961%3A2156)
